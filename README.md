@@ -20,4 +20,8 @@ jupyter notebook StarterNotebook.ipynb
  
  1-first trial 
  Run Jupyter notebook Notebook1.ipynb
- 
+                  Log Loss	                AUC	               Score
+الأول (public LB)	0.2255	               0.9241	          0.7423
+احنا (OOF)         0.2347                 0.9176	         0.7303
+       diff            0.0093          	  0.0065	          0.0119
+

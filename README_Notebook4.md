@@ -26,7 +26,7 @@ The approach follows the public 2nd place write-up of the September edition of t
 ## Outputs
 
 - submission_structural.csv: structural model alone. This file was produced and checked on the real data (ID order, range, mean 0.15 per test snapshot).
-- submission_nb5.csv: final file (structural + residual if it helps).
+- submission_nb4.csv: final file (structural + residual if it helps).
 
 ## Reading the results
 

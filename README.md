@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Financial Stress Prediction – 8th place on Zindi" width="100%"/>
+<img src="assets/banner.png" alt="Financial Stress Prediction – 8th place on Zindi" width="100%"/>
 
 <br/>
 
@@ -28,7 +28,7 @@ A fast, deterministic, fully reproducible solution that finished **8th** in the 
 
 <p align="center">
   <a href="COMPETITION_URL">
-    <img src="assets/certificate.png" alt="Zindi certificate – 8th place" width="640"/>
+    <img src="Zindi_certificate.png" alt="Zindi certificate – 8th place" width="640"/>
   </a>
 </p>
 
@@ -60,7 +60,7 @@ A fast, deterministic, fully reproducible solution that finished **8th** in the 
 | Zindi private leaderboard | | | **0.735653011** (8th) |
 
 <p align="center">
-  <img src="assets/journey.svg" alt="Public score by approach" width="760"/>
+  <img src="assets/journey.png" alt="Public score by approach" width="760"/>
 </p>
 
 > [!TIP]

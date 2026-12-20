@@ -113,8 +113,8 @@ Shallow, heavily regularised trees (`num_leaves` 7 to 15, `max_depth` 3 to 4) le
 **1. Clone and install**
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME.git
-cd REPO_NAME
+git clone https://github.com/Gehan3/Financial-Stress-Prediction-Challenge
+cd Financial-Stress-Prediction-Challenge
 
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
@@ -125,7 +125,7 @@ pip install jupyterlab
 
 **2. Get the data**
 
-Download `Train.csv`, `Test.csv` and `SampleSubmission.csv` from the [competition page](COMPETITION_URL) and put them **in the repository root**, next to the notebook. The data is not stored in this repository.
+Download `Train.csv`, `Test.csv` and `SampleSubmission.csv` and put them **in the repository root**, next to the notebook. The data is not stored in this repository.
 
 **3. Run**
 
@@ -172,13 +172,10 @@ jupyter nbconvert --to notebook --execute financial_stress_solution.ipynb
 3. **Test your assumptions.** Ablations showed which parts of the pipeline mattered and which did not.
 4. **Document what you use,** including the uncomfortable parts.
 
-## 🙏 Acknowledgements
-
-The structural probit formulation was inspired by the public write-up of the September edition of this challenge: [`AbderrahmaneTB/financial-stress-prediction-2nd-place`](https://github.com/AbderrahmaneTB/financial-stress-prediction-2nd-place). All code in this repository was written from scratch and trained only on the October competition data. Thanks to [Zindi](https://zindi.africa) for hosting the challenge.
 
 ## 📬 Contact
 
-**Gehan Sultan** · Zindi: [`Gehan_sultan`](https://zindi.africa/users/Gehan_sultan) · [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN) · [GitHub](https://github.com/YOUR_GITHUB_USERNAME)
+**Gehan Sultan**  · [LinkedIn](https://www.linkedin.com/in/gehan-sultan/) · [GitHub](https://github.com/gehan3)
 
 If you find this useful, a ⭐ on the repository is appreciated.
 
